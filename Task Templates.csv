@@ -1682,11 +1682,6 @@ task_risk_treatment_strat,Risk treatment strategies identified,"Ensure the organ
 Typical tests may include reviewing the documented strategy (Risk Management Policy),  viewing the risk register, verifying risk-treatment options are linked to tolerance levels, and confirming approval by leadership.
 
 All risks tracked within the risk register should have a risk treatment plan applied",operational
-task_roles_and_responsibilities_policy_maintained,Roles and Responsibilities Policy maintained,"A Roles and Responsibilities Policy or similar with processes to see that roles and responsibilities for the design, development, implementation, operation, maintenance, and monitoring of information security controls are formally assigned.
-
-All positions at the company have detailed job descriptions that define roles and responsibilities and are freely available to personnel.
-
-Evidence that employees have accepted the policy",organisational
 task_rto_defined,RTO and RPO are defined and risk aligned,Check that recovery time objectives (RTO) and recovery point objectives (RPO) for each business function have been set and are risk aligned i.e. if it is a critical or important function.,organisational
 task_sanctions_policy_statement_maintained,Sanctions Policy Statement Maintained,"Ensure an Sanctions Policy Statement is developed, approved, and maintained that defines purpose, scope, roles, responsibilities, management commitment, and compliance obligations.
 
